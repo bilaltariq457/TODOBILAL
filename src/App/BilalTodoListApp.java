@@ -362,7 +362,7 @@ public class BilalTodoListApp extends JFrame {
     private void clearFields() {
         titleField.setText("");
         descField.setText("");
-                JOptionPane.showMessageDialog(this, "Task updated successfully!");
+        
     }
 
     public static void main(String[] args) {
